@@ -6,187 +6,37 @@ log-level: warning
 
 proxies:
   - name: "proxy-1"
-    server: "188.114.98.0"
-    port: 443
+    server: "67.220.95.3"
+    port: 18000
     udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "edge"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-      headers:
-        Host: "freeceshi6.frii.site"
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-2"
-    server: "84.17.41.2"
-    port: 18000
+    server: "172.64.154.113"
+    port: 8443
     udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.net"
+      headers:
+        Host: "freeceshi6.frii.site"
   - name: "proxy-3"
-    server: "188.114.98.0"
-    port: 443
+    server: "67.220.95.3"
+    port: 18000
     udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "ios"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-4"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-5"
-    server: "104.18.33.45"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-6"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-7"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram---mehrosaboran"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-8"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-9"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-10"
-    server: "169.197.142.22"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-11"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.net?ed#Telegram---SAFEWEBSBOT"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-12"
-    server: "66.94.113.190"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "31ce0fbd-130b-4188-82ac-5db19bc9debd"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.tesla.com"
-    reality-opts:
-      public-key: "02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q"
-      short-id: "53050dd29221b30f"
-    client-fingerprint: "firefox"
-  - name: "proxy-13"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=512"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-14"
-    server: "104.18.41.190"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-15"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
-    tls: true
-    servername: "farsnewsir.pages.dev"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "farsnewsir.pages.dev"
-  - name: "proxy-16"
-    server: "202.37.33.80"
+    server: "162.159.254.201"
     port: 443
     udp: true
     type: "vless"
@@ -198,585 +48,68 @@ proxies:
       path: "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-17"
-    server: "104.18.41.190"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-18"
-    server: "84.17.41.2"
+  - name: "proxy-5"
+    server: "67.220.95.3"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-19"
-    server: "104.18.32.47"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-20"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-21"
-    server: "104.16.148.244"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-22"
-    server: "185.18.250.2"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "af3631e1-b5ca-430c-8d1c-bf6ea25041f4"
-    tls: true
-    servername: "worker3.fotatoc62553.workers.dev"
-    client-fingerprint: "firefox"
-    network: "ws"
-    ws-opts:
-      path: "/ZSwEHuFy9lC7zgDp"
-      headers:
-        Host: "worker3.fotatoc62553.workers.dev"
-  - name: "proxy-23"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-24"
-    server: "leviko-us4350.shopingggg.ir"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-25"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-26"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "ios"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---Safewebsbot"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-27"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.net"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-28"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-29"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip?ed#"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-30"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "firefox"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-31"
-    server: "185.18.250.2"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "b792e0ce-39c4-4d50-b83f-9080139bf3e0"
-    tls: true
-    servername: "worker3.najefe48575.workers.dev"
-    client-fingerprint: "firefox"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "worker3.najefe48575.workers.dev"
-  - name: "proxy-32"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-33"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-34"
-    server: "leviko-us4350.shopingggg.ir"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-35"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-36"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/??ed=2048"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-37"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-38"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "edge"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-39"
-    server: "67.220.85.46"
+  - name: "proxy-6"
+    server: "67.220.95.3"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-40"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "safari"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-41"
-    server: "67.220.85.46"
+  - name: "proxy-7"
+    server: "67.220.95.3"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-42"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-43"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "ios"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-44"
-    server: "169.197.142.22"
+  - name: "proxy-8"
+    server: "67.220.95.3"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-45"
-    server: "67.220.85.46"
+  - name: "proxy-9"
+    server: "67.220.95.3"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-46"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-47"
+  - name: "proxy-10"
     server: "188.114.98.0"
     port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "firefox"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-48"
-    server: "172.67.75.172"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-49"
-    server: "8.6.112.86"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-50"
-    server: "23.150.152.65"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-51"
-    server: "172.64.155.209"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-52"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.net"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-53"
-    server: "162.251.61.46"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-54"
-    server: "172.64.150.28"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-55"
-    server: "172.67.68.157"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-56"
-    server: "172.64.154.211"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-57"
-    server: "104.18.33.45"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-58"
-    server: "172.67.66.177"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-59"
-    server: "172.67.68.157"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-60"
-    server: "51.222.141.125"
-    port: 445
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
-  - name: "proxy-61"
-    server: "162.159.254.201"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-62"
-    server: "104.20.0.89"
-    port: 2053
     udp: true
     type: "vless"
     uuid: "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
     tls: true
     servername: "farsnewsir.pages.dev"
-    client-fingerprint: "firefox"
     network: "ws"
     ws-opts:
       path: "/"
       headers:
         Host: "farsnewsir.pages.dev"
-  - name: "proxy-63"
+  - name: "proxy-11"
+    server: "67.220.85.46"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-12"
     server: "169.40.42.89"
     port: 443
     udp: true
@@ -789,79 +122,7 @@ proxies:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
     client-fingerprint: "ios"
-  - name: "proxy-64"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM-MARAMBASHI-MARAMBASHI-MARAMBASHI-MARAMBASHI?ed=512"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-65"
-    server: "162.251.60.97"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-66"
-    server: "104.16.149.244"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-67"
-    server: "104.24.197.20"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-68"
-    server: "169.197.142.22"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-69"
-    server: "104.26.13.31"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-70"
+  - name: "proxy-13"
     server: "172.64.154.113"
     port: 8443
     udp: true
@@ -875,54 +136,61 @@ proxies:
       path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-71"
-    server: "188.114.96.6"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-72"
-    server: "104.26.13.54"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-73"
-    server: "188.114.99.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-74"
-    server: "23.162.200.198"
+  - name: "proxy-14"
+    server: "67.220.85.46"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-75"
+  - name: "proxy-15"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-16"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-17"
+    server: "67.220.95.3"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-18"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-19"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-20"
     server: "172.64.154.113"
     port: 8443
     udp: true
@@ -932,20 +200,114 @@ proxies:
     servername: "freeceshi6.frii.site"
     network: "ws"
     ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram—PLANB_NET—PLANB_NET—PLANB_NET—PLANB_NET"
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-76"
-    server: "167.88.63.47"
-    port: 1270
+  - name: "proxy-21"
+    server: "84.17.41.2"
+    port: 18000
     udp: true
     type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
+  - name: "proxy-22"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-77"
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-23"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-24"
+    server: "104.18.41.190"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-25"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram---mehrosaboran"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-26"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=512"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-27"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=512"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-28"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---Safewebsbot"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-29"
     server: "188.114.98.0"
     port: 443
     udp: true
@@ -953,27 +315,14 @@ proxies:
     uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
     tls: true
     servername: "freeceshi6.frii.site"
-    client-fingerprint: "ios"
+    client-fingerprint: "edge"
     network: "ws"
     ws-opts:
       path: "/"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-78"
-    server: "188.114.98.0"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip?ed"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "proxy-79"
-    server: "104.26.12.54"
+  - name: "proxy-30"
+    server: "8.6.112.86"
     port: 443
     udp: true
     type: "vless"
@@ -985,19 +334,99 @@ proxies:
       path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-80"
-    server: "172.111.36.137"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-81"
+  - name: "proxy-31"
     server: "172.64.154.113"
     port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "edge"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-32"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-33"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-34"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "qq"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-35"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-36"
+    server: "172.66.47.74"
+    port: 2083
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.net"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-37"
+    server: "104.18.41.190"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-38"
+    server: "188.114.98.0"
+    port: 443
     udp: true
     type: "vless"
     uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
@@ -1006,10 +435,46 @@ proxies:
     client-fingerprint: "firefox"
     network: "ws"
     ws-opts:
-      path: "/"
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-82"
+  - name: "proxy-39"
+    server: "23.162.200.198"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-40"
+    server: "172.64.155.209"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-41"
+    server: "172.67.66.177"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-42"
     server: "104.18.20.69"
     port: 443
     udp: true
@@ -1022,8 +487,8 @@ proxies:
       path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-83"
-    server: "104.16.148.244"
+  - name: "proxy-43"
+    server: "104.24.196.20"
     port: 443
     udp: true
     type: "vless"
@@ -1035,8 +500,69 @@ proxies:
       path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-84"
-    server: "104.20.6.134"
+  - name: "proxy-44"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-45"
+    server: "188.114.96.6"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-46"
+    server: "104.26.12.54"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-47"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-48"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-49"
+    server: "188.114.96.6"
     port: 443
     udp: true
     type: "vless"
@@ -1048,7 +574,173 @@ proxies:
       path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-85"
+  - name: "proxy-50"
+    server: "188.114.99.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-51"
+    server: "104.26.13.31"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-52"
+    server: "104.26.12.54"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-53"
+    server: "8.6.112.4"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-54"
+    server: "104.18.32.47"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-55"
+    server: "162.159.135.234"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "b919e303-fc61-490b-932e-0db7ced5f4d4"
+    tls: true
+    servername: "argo-n507-p20000.carolyn123.com"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "argo-n507-p20000.carolyn123.com"
+  - name: "proxy-56"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-57"
+    server: "172.67.75.172"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-58"
+    server: "104.24.197.20"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-59"
+    server: "104.20.6.134"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-60"
+    server: "38.110.1.246"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-61"
+    server: "104.18.20.69"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-62"
+    server: "162.159.254.201"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-63"
     server: "104.18.21.69"
     port: 443
     udp: true
@@ -1062,8 +754,16 @@ proxies:
       path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-86"
-    server: "104.26.12.31"
+  - name: "proxy-64"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-65"
+    server: "188.114.98.0"
     port: 443
     udp: true
     type: "vless"
@@ -1072,11 +772,11 @@ proxies:
     servername: "freeceshi6.frii.site"
     network: "ws"
     ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-87"
-    server: "104.26.13.31"
+  - name: "proxy-66"
+    server: "104.26.13.54"
     port: 443
     udp: true
     type: "vless"
@@ -1088,8 +788,43 @@ proxies:
       path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-88"
+  - name: "proxy-67"
     server: "104.20.5.134"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-68"
+    server: "158.173.24.73"
+    port: 443
+    udp: true
+    type: "ss"
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+  - name: "proxy-69"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.net?ed"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-70"
+    server: "104.20.6.134"
     port: 443
     udp: true
     type: "vless"
@@ -1101,7 +836,28 @@ proxies:
       path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-89"
+  - name: "proxy-71"
+    server: "172.67.68.157"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-72"
+    server: "23.230.52.119"
+    port: 42878
+    udp: true
+    type: "ss"
+    cipher: "chacha20-ietf-poly1305"
+    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
+  - name: "proxy-73"
     server: "134.195.196.211"
     port: 18000
     udp: true
@@ -1109,8 +865,177 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-90"
+  - name: "proxy-74"
+    server: "51.222.136.236"
+    port: 8882
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+  - name: "proxy-75"
     server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-76"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-77"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-78"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-79"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-80"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-81"
+    server: "142.202.51.22"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-82"
+    server: "23.162.200.198"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-83"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "ios"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-84"
+    server: "51.222.12.127"
+    port: 445
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+  - name: "proxy-85"
+    server: "23.162.200.198"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-86"
+    server: "104.18.32.47"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-87"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-88"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-89"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-90"
+    server: "38.110.1.246"
     port: 18000
     udp: true
     type: "vmess"
@@ -1118,7 +1043,7 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-91"
-    server: "104.20.6.134"
+    server: "172.64.155.209"
     port: 443
     udp: true
     type: "vless"
@@ -1131,7 +1056,7 @@ proxies:
       headers:
         Host: "freeceshi6.frii.site"
   - name: "proxy-92"
-    server: "23.162.200.198"
+    server: "38.110.1.246"
     port: 18000
     udp: true
     type: "vmess"
@@ -1139,8 +1064,179 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-93"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-94"
+    server: "38.110.1.246"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-95"
+    server: "cf.090227.xyz"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "419032d7-2247-49c9-85c8-cc454b7c11d6"
+    tls: true
+    servername: "tiffany-capability-very-apartments.trycloudflare.com"
+    network: "ws"
+    ws-opts:
+      path: "/vl-419032d7"
+      headers:
+        Host: "tiffany-capability-very-apartments.trycloudflare.com"
+  - name: "proxy-96"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-97"
+    server: "172.99.189.142"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-98"
     server: "172.64.154.113"
     port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-99"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-100"
+    server: "38.114.120.221"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-101"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-102"
+    server: "leviko-us4350.shopingggg.ir"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-103"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-104"
+    server: "167.17.64.22"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-105"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-106"
+    server: "151.241.19.36"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-107"
+    server: "51.158.206.8"
+    port: 23576
+    udp: true
+    type: "vless"
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "fuck.rkn"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+    client-fingerprint: "chrome"
+  - name: "proxy-108"
+    server: "167.17.64.27"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-109"
+    server: "188.114.98.0"
+    port: 443
     udp: true
     type: "vless"
     uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
@@ -1149,221 +1245,305 @@ proxies:
     client-fingerprint: "ios"
     network: "ws"
     ws-opts:
-      path: "/?TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=512"
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "freeceshi6.frii.site"
-  - name: "proxy-94"
-    server: "134.195.196.211"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-95"
-    server: "134.195.196.211"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-96"
-    server: "67.220.95.3"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-97"
-    server: "23.162.200.198"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-98"
-    server: "134.195.196.211"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-99"
-    server: "67.220.95.3"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-100"
-    server: "158.101.151.157"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    reality-opts:
-      public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
-      short-id: "684c7531e599dec0"
-    client-fingerprint: "chrome"
-  - name: "proxy-101"
-    server: "67.220.95.3"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-102"
-    server: "162.251.62.42"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-103"
-    server: "38.110.1.246"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-104"
-    server: "67.220.95.3"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-105"
-    server: "162.251.62.44"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-106"
-    server: "38.110.1.246"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-107"
-    server: "67.220.95.3"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-108"
-    server: "168.138.43.75"
-    port: 80
-    udp: true
-    type: "vmess"
-    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/cctv13.m3u8"
-      headers:
-        Host: "jp01.a0a.xyz"
-  - name: "proxy-109"
-    server: "38.110.1.246"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
   - name: "proxy-110"
-    server: "38.110.1.246"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-111"
-    server: "67.220.95.3"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-112"
-    server: "158.173.24.73"
-    port: 443
-    udp: true
-    type: "ss"
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "proxy-113"
-    server: "jp2music.xyy123.win"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "8816de02-ceeb-4155-a539-074e8de44ee6"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "us.amazon.com"
-    reality-opts:
-      public-key: "GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc"
-      short-id: "253e450553a2"
-    client-fingerprint: "chrome"
-  - name: "proxy-114"
-    server: "140.238.2.250"
-    port: 443
-    udp: true
-    type: "vmess"
-    uuid: "41a7089a-040b-4538-8b8d-010902405bde"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-115"
-    server: "161.33.20.255"
-    port: 8880
-    udp: true
-    type: "vmess"
-    uuid: "e0856508-d693-450a-a099-455091dc4f25"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/e0856508-d693-450a-a099-455091dc4f25-vm"
-  - name: "proxy-116"
     server: "151.241.19.29"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-117"
-    server: "38.114.120.221"
+  - name: "proxy-111"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-112"
+    server: "23.162.152.22"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-113"
+    server: "172.64.150.28"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-114"
+    server: "leviko-us6278.shopingggg.ir"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-115"
+    server: "104.16.148.244"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-116"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip?ed#"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-117"
+    server: "185.177.229.95"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "proxy-118"
+    server: "167.17.64.175"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-119"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-120"
+    server: "202.50.253.63"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-121"
+    server: "38.109.228.110"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-122"
+    server: "202.50.253.72"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-123"
+    server: "188.114.98.0"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-124"
+    server: "185.164.175.81"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-125"
+    server: "149.22.87.240"
+    port: 443
+    udp: true
+    type: "ss"
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+  - name: "proxy-126"
+    server: "202.50.253.18"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-127"
+    server: "82.110.60.9"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-128"
+    server: "leviko-us4350.shopingggg.ir"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-129"
+    server: "164.37.224.238"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "f0d7aft.nl13.h1clayd.click"
+    reality-opts:
+      public-key: "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI"
+      short-id: "8956c57cb4c4f8d2"
+    client-fingerprint: "chrome"
+  - name: "proxy-130"
+    server: "172.64.154.211"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-131"
+    server: "202.50.253.99"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-132"
+    server: "23.166.88.127"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-133"
+    server: "108.181.121.170"
+    port: 443
+    udp: true
+    type: "ss"
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
+  - name: "proxy-134"
+    server: "202.50.253.27"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-135"
+    server: "202.50.253.54"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-136"
+    server: "202.50.253.45"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-137"
+    server: "104.18.33.45"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-138"
+    server: "138.199.55.243"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-139"
+    server: "202.50.253.36"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-140"
+    server: "104.16.149.244"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "proxy-141"
     server: "108.159.247.2"
     port: 443
     udp: true
@@ -1377,66 +1557,93 @@ proxies:
       path: "/"
       headers:
         Host: "d1aedflfr97jes.cloudfront.net"
-  - name: "proxy-119"
-    server: "172.99.189.142"
-    port: 19999
+  - name: "proxy-142"
+    server: "45.90.59.15"
+    port: 443
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-120"
-    server: "151.241.19.36"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-121"
-    server: "167.17.64.22"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-122"
-    server: "142.202.51.22"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-123"
-    server: "202.50.253.99"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-124"
-    server: "149.88.23.202"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-125"
-    server: "149.7.16.228"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: "vless"
+    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-126"
-    server: "167.17.64.27"
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
+      short-id: "19253fae84102271"
+    client-fingerprint: "firefox"
+  - name: "proxy-143"
+    server: "186.190.215.251"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-144"
+    server: "108.159.247.3"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c"
+    tls: true
+    servername: "d1aedflfr97jes.cloudfront.net"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "d1aedflfr97jes.cloudfront.net"
+  - name: "proxy-145"
+    server: "202.50.253.90"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-146"
+    server: "202.50.253.81"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-147"
+    server: "31.58.212.76"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "frames.larchstatic.com"
+    reality-opts:
+      public-key: "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM"
+      short-id: "8c5d1aac44870976"
+    client-fingerprint: "firefox"
+  - name: "proxy-148"
+    server: "94.156.122.124"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "a23ac1b5-6644-4140-901f-bb5b2d509578"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.google.com"
+    reality-opts:
+      public-key: "m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I"
+      short-id: "e9f4f534fd"
+    client-fingerprint: "chrome"
+  - name: "proxy-149"
+    server: "158.101.151.157"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    reality-opts:
+      public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
+      short-id: "684c7531e599dec0"
+    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: Auto
@@ -1572,6 +1779,29 @@ proxy-groups:
       - "proxy-124"
       - "proxy-125"
       - "proxy-126"
+      - "proxy-127"
+      - "proxy-128"
+      - "proxy-129"
+      - "proxy-130"
+      - "proxy-131"
+      - "proxy-132"
+      - "proxy-133"
+      - "proxy-134"
+      - "proxy-135"
+      - "proxy-136"
+      - "proxy-137"
+      - "proxy-138"
+      - "proxy-139"
+      - "proxy-140"
+      - "proxy-141"
+      - "proxy-142"
+      - "proxy-143"
+      - "proxy-144"
+      - "proxy-145"
+      - "proxy-146"
+      - "proxy-147"
+      - "proxy-148"
+      - "proxy-149"
 
 rules:
   - MATCH,Auto
