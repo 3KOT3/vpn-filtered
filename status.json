@@ -1,56 +1,58 @@
 {
   "schema": 1,
-  "run_id": "1795907322-fd0f9a64be9f",
-  "finished_at": "2026-11-28T23:08:42Z",
-  "finished_epoch": 1795907322,
-  "duration_sec": 45.0,
+  "run_id": "1795927362-18a3950b7ef2",
+  "finished_at": "2026-11-29T04:42:42Z",
+  "finished_epoch": 1795927362,
+  "duration_sec": 44.1,
   "sources": [
     "DarkRoyalty/shnajder-vpn-configs/githubmirror/6.txt",
     "DarkRoyalty/shnajder-vpn-configs/githubmirror/23.txt",
     "DarkRoyalty/shnajder-vpn-configs/githubmirror/22.txt"
   ],
   "counts": {
-    "lines": 392,
-    "parsed": 360,
-    "unsupported": 28,
-    "duplicates": 1,
-    "unique": 360,
-    "tcp_alive": 341,
-    "youtube_ok": 249,
-    "telegram_ok": 220,
-    "telegram_dc_ok": 220,
-    "latency_ok": 220,
-    "speed_ok": 138,
-    "kept": 138,
+    "lines": 410,
+    "parsed": 401,
+    "unsupported": 9,
+    "duplicates": 0,
+    "unique": 401,
+    "tcp_alive": 397,
+    "youtube_ok": 243,
+    "telegram_ok": 222,
+    "telegram_dc_ok": 222,
+    "latency_ok": 222,
+    "speed_ok": 106,
+    "kept": 106,
     "speed_tier": 3.0
   },
   "by_protocol": {
-    "vmess": 37,
-    "vless": 73,
-    "shadowsocks": 28
+    "vless": 63,
+    "vmess": 24,
+    "shadowsocks": 19
   },
   "by_country": {
-    "CA": 68,
-    "US": 31,
-    "??": 2,
-    "SE": 5,
-    "GB": 6,
-    "FR": 7,
-    "NL": 3,
-    "IT": 11,
+    "??": 5,
+    "CA": 54,
+    "US": 19,
+    "GB": 14,
+    "DE": 2,
+    "NL": 4,
+    "JP": 1,
+    "ES": 1,
     "AT": 1,
-    "CH": 2,
-    "JP": 2
+    "IT": 1,
+    "FR": 2,
+    "RO": 1,
+    "CH": 1
   },
   "unsupported_reasons": {
-    "transport-xhttp-unsupported": 28
+    "transport-xhttp-unsupported": 9
   },
   "link_plain": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/1.txt",
-  "link_plain_bust": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/1.txt?t=1795907322",
+  "link_plain_bust": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/1.txt?t=1795927362",
   "link_auto": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/auto.json",
-  "link_auto_bust": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/auto.json?t=1795907322",
+  "link_auto_bust": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/auto.json?t=1795927362",
   "link_base64": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/1-base64.txt",
-  "link_base64_bust": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/1-base64.txt?t=1795907322",
+  "link_base64_bust": "https://github.com/3KOT3/vpn-filtered/raw/refs/heads/main/1-base64.txt?t=1795927362",
   "html_plain": "https://github.com/3KOT3/vpn-filtered/blob/main/1.txt",
   "params": {
     "min_mbps": 3.0,
@@ -62,129 +64,129 @@
   },
   "top": [
     {
-      "name": "[🇨🇦] [vm-no-ra] [261128-120301.562]",
-      "protocol": "vmess",
-      "country": "CA",
-      "server": "134.195.196.211",
-      "mbps": 13.122,
-      "youtube_ms": 92,
-      "telegram_ms": 314
-    },
-    {
-      "name": "[🇨🇦] [vm-no-ra] [261128-120301.798]",
-      "protocol": "vmess",
-      "country": "CA",
-      "server": "134.195.196.211",
-      "mbps": 12.905,
-      "youtube_ms": 93,
-      "telegram_ms": 345
-    },
-    {
-      "name": "[🇺🇸] [vm-no-ra] [261128-120235.863]",
-      "protocol": "vmess",
-      "country": "US",
-      "server": "67.220.85.46",
-      "mbps": 12.214,
-      "youtube_ms": 97,
-      "telegram_ms": 357
-    },
-    {
-      "name": "[🇺🇸] [vl-tl-ws] [261128-115346.585]",
+      "name": "🏳[openproxylist.com] vless-",
       "protocol": "vless",
-      "country": "US",
-      "server": "162.159.254.201",
-      "mbps": 12.067,
-      "youtube_ms": 69,
-      "telegram_ms": 641
+      "country": "??",
+      "server": "172.64.154.113",
+      "mbps": 18.571,
+      "youtube_ms": 87,
+      "telegram_ms": 697
+    },
+    {
+      "name": "🇨🇦[openproxylist.com] vmess-CA",
+      "protocol": "vmess",
+      "country": "CA",
+      "server": "134.195.196.211",
+      "mbps": 13.717,
+      "youtube_ms": 92,
+      "telegram_ms": 315
+    },
+    {
+      "name": "[🇨🇦] [vm-no-ra] [261129-033626.769]",
+      "protocol": "vmess",
+      "country": "CA",
+      "server": "134.195.196.211",
+      "mbps": 13.684,
+      "youtube_ms": 97,
+      "telegram_ms": 388
     },
     {
       "name": "🏳[openproxylist.com] ss-",
       "protocol": "shadowsocks",
       "country": "??",
-      "server": "51.222.141.125",
-      "mbps": 12.012,
-      "youtube_ms": 92,
-      "telegram_ms": 694
+      "server": "51.222.136.236",
+      "mbps": 11.996,
+      "youtube_ms": 94,
+      "telegram_ms": 602
     },
     {
-      "name": "🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]",
-      "protocol": "vless",
+      "name": "[🇨🇦] [vm-no-ra] [261129-033626.636]",
+      "protocol": "vmess",
       "country": "CA",
-      "server": "172.67.68.157",
-      "mbps": 11.852,
-      "youtube_ms": 149,
-      "telegram_ms": 715
+      "server": "134.195.196.211",
+      "mbps": 8.286,
+      "youtube_ms": 94,
+      "telegram_ms": 381
     },
     {
-      "name": "[🇺🇸] [vm-no-ra] [261128-120236.119]",
+      "name": "[🇺🇸] [vm-no-ra] [261129-033603.912]",
       "protocol": "vmess",
       "country": "US",
       "server": "67.220.95.3",
-      "mbps": 9.934,
-      "youtube_ms": 2548,
-      "telegram_ms": 328
+      "mbps": 8.088,
+      "youtube_ms": 107,
+      "telegram_ms": 332
     },
     {
-      "name": "🌐 Anycast-IP | 🇨🇦 | [BL]",
-      "protocol": "vless",
-      "country": "CA",
-      "server": "8.6.112.4",
-      "mbps": 9.411,
-      "youtube_ms": 75,
-      "telegram_ms": 895
-    },
-    {
-      "name": "🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]",
-      "protocol": "vless",
-      "country": "CA",
-      "server": "188.114.99.0",
-      "mbps": 9.151,
-      "youtube_ms": 83,
-      "telegram_ms": 663
-    },
-    {
-      "name": "[🇺🇸] [vm-no-ra] [261128-120235.915]",
+      "name": "[🇨🇦] [vm-no-ra] [261129-033626.725]",
       "protocol": "vmess",
-      "country": "US",
-      "server": "67.220.85.46",
-      "mbps": 8.754,
-      "youtube_ms": 80,
-      "telegram_ms": 344
+      "country": "CA",
+      "server": "134.195.196.211",
+      "mbps": 7.709,
+      "youtube_ms": 67,
+      "telegram_ms": 382
+    },
+    {
+      "name": "[🇨🇦] [vm-no-ra] [261129-033626.901]",
+      "protocol": "vmess",
+      "country": "CA",
+      "server": "134.195.196.211",
+      "mbps": 7.581,
+      "youtube_ms": 107,
+      "telegram_ms": 353
+    },
+    {
+      "name": "🇨🇦[openproxylist.com] ss-CA",
+      "protocol": "shadowsocks",
+      "country": "CA",
+      "server": "51.222.141.125",
+      "mbps": 7.012,
+      "youtube_ms": 104,
+      "telegram_ms": 529
+    },
+    {
+      "name": "[🇨🇦] [vm-no-ra] [261129-033626.857]",
+      "protocol": "vmess",
+      "country": "CA",
+      "server": "134.195.196.211",
+      "mbps": 6.398,
+      "youtube_ms": 96,
+      "telegram_ms": 352
     }
   ],
   "speed_threshold": 3.0,
   "by_source": [
     {
       "source": "22",
-      "parsed": 142,
-      "alive": 142,
-      "youtube": 86,
-      "telegram": 77,
-      "dc": 77,
-      "kept": 43
+      "parsed": 143,
+      "alive": 143,
+      "youtube": 80,
+      "telegram": 66,
+      "dc": 66,
+      "kept": 27
     },
     {
       "source": "23",
-      "parsed": 126,
-      "alive": 123,
-      "youtube": 101,
-      "telegram": 85,
-      "dc": 85,
-      "kept": 65
+      "parsed": 148,
+      "alive": 148,
+      "youtube": 70,
+      "telegram": 69,
+      "dc": 69,
+      "kept": 54
     },
     {
       "source": "6",
-      "parsed": 92,
-      "alive": 76,
-      "youtube": 62,
-      "telegram": 58,
-      "dc": 58,
-      "kept": 30
+      "parsed": 110,
+      "alive": 106,
+      "youtube": 93,
+      "telegram": 87,
+      "dc": 87,
+      "kept": 25
     }
   ],
   "invariant": {
     "description": "в списке только те конфиги, где работают И YouTube, И Telegram",
-    "kept": 138,
+    "kept": 106,
     "kept_without_youtube": 0,
     "kept_without_telegram": 0,
     "all_pass_both": true
