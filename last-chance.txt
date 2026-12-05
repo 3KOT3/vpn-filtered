@@ -1,4 +1,4 @@
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#Прокси 1
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?type=ws&security=tls&fp=edge&host=farsnewsir.pages.dev#Прокси 2
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?alpn=http%2F1.1&fp=chrome&host=farsnewsir.pages.dev&path=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=farsnewsir.pages.dev&type=ws#Прокси 3
-vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwicG9ydCI6IjE4MDAwIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJb8J+HuvCfh7hdIFt2bS1uby1yYV0gWzI2MTIwNC0xODU5MzIuNTUyXSJ9Cg==#Прокси 4
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&host=farsnewsir.pages.dev&security=tls&sni=farsnewsir.pages.dev&type=ws&fp=safari#Прокси 1
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?alpn=http%2F1.1&fp=chrome&host=farsnewsir.pages.dev&path=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=farsnewsir.pages.dev&type=ws#Прокси 2
+vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=chrome&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&sni=www.amd.com&sid=99d2b87fbd#Прокси 3
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.150.152.38:19999#Прокси 4
