@@ -1,6 +1,6 @@
 # Отфильтрованный список VPN-конфигов
 
-Обновлено: **2026-12-05T14:56:27Z** UTC (прогон занял 61 с)
+Обновлено: **2026-12-05T23:38:35Z** UTC (прогон занял 47 с)
 
 ## Что проверялось
 
@@ -16,62 +16,63 @@
 
 | Шаг | Осталось |
 | --- | ---: |
-| Строк в источниках | 408 |
-| Разобрано в конфиги | 367 |
-| Уникальных | 367 |
-| Endpoint отвечает по TCP | 346 |
-| YouTube доступен | 217 |
-| + Telegram (HTTP) доступен | 195 |
-| + дата-центр Telegram доступен | 195 |
-| + скорость ≥ 3.0 Мбит/с | 87 |
-| **В итоговом списке** | **87** |
+| Строк в источниках | 370 |
+| Разобрано в конфиги | 334 |
+| Уникальных | 334 |
+| Endpoint отвечает по TCP | 323 |
+| YouTube доступен | 245 |
+| + Telegram (HTTP) доступен | 215 |
+| + дата-центр Telegram доступен | 215 |
+| + скорость ≥ 3.0 Мбит/с | 93 |
+| **В итоговом списке** | **93** |
 
 ## По протоколам
 
 | Протокол | В списке |
 | --- | ---: |
-| shadowsocks | 30 |
-| vmess | 30 |
-| vless | 27 |
+| vless | 43 |
+| shadowsocks | 26 |
+| vmess | 24 |
 
 ## По странам
 
 | Страна | В списке |
 | --- | ---: |
-| US | 36 |
-| CA | 10 |
-| IT | 10 |
-| FR | 6 |
+| US | 29 |
+| CA | 14 |
+| FR | 9 |
+| IT | 9 |
+| DE | 7 |
 | CH | 5 |
 | SE | 5 |
-| DE | 4 |
+| NL | 4 |
 | GB | 3 |
-| JP | 3 |
-| NL | 2 |
-| ?? | 1 |
-| AT | 1 |
+| ?? | 3 |
+| JP | 2 |
 | ES | 1 |
+| AT | 1 |
+| BG | 1 |
 
 ## Самые быстрые
 
 | # | Имя | Протокол | Страна | Мбит/с | YouTube, мс | Telegram, мс |
 | ---: | --- | --- | --- | ---: | ---: | ---: |
-| 1 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 15.07 | 67 | 354 |
-| 2 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 13.57 | 76 | 362 |
-| 3 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 13.53 | 71 | 376 |
-| 4 | [🇨🇦] [vm-no-ra] [261205-022620.914] | vmess | CA | 12.57 | 91 | 514 |
-| 5 | 🇺🇸 United States, Sulphur Springs | [BL] | vless | US | 12.09 | 111 | 369 |
-| 6 | 🇺🇸 United States, Flatlands | [BL] | vless | US | 11.93 | 89 | 322 |
-| 7 | 🇺🇸 United States, Flatlands | [BL] | vless | US | 11.85 | 115 | 320 |
-| 8 | 🇺🇸 United States, Sulphur Springs | [BL] | vless | US | 11.84 | 106 | 402 |
-| 9 | [🇨🇦] [vm-no-ra] [261205-022620.251] | vmess | CA | 11.38 | 95 | 346 |
-| 10 | [🇺🇸] [vl-re-ra] [261205-021803.331] | vless | US | 11.19 | 98 | 519 |
+| 1 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [BL] | vless | CA | 13.52 | 147 | 790 |
+| 2 | [🇨🇦] [vm-no-ra] [261205-220237.900] | vmess | CA | 13.07 | 99 | 343 |
+| 3 | 🇺🇸 United States, Sulphur Springs | [BL] | vless | US | 12.12 | 2102 | 412 |
+| 4 | 🇺🇸 United States, North Bergen | [BL] | vless | US | 11.59 | 153 | 316 |
+| 5 | 🇺🇸 United States, Secaucus | [BL] | vless | US | 11.55 | 88 | 312 |
+| 6 | 🇺🇸 United States, North Bergen | [BL] | vless | US | 11.49 | 78 | 317 |
+| 7 | 🇺🇸 United States, Secaucus | [BL] | vless | US | 11.11 | 92 | 333 |
+| 8 | [🇨🇦] [vm-no-ra] [261205-220238.986] | vmess | CA | 11.01 | 97 | 343 |
+| 9 | [🇨🇦] [vm-no-ra] [261205-220237.946] | vmess | CA | 10.91 | 97 | 342 |
+| 10 | [🇺🇸] [vl-re-ra] [261205-215504.973] | vless | US | 10.73 | 97 | 335 |
 
 ## Что не удалось проверить
 
 | Причина | Конфигов |
 | --- | ---: |
-| transport-xhttp-unsupported | 40 |
+| transport-xhttp-unsupported | 36 |
 
 ## Ссылки
 
