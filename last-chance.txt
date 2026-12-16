@@ -1,4 +1,4 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.214.215.218:19999#Прокси 1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@92.113.194.9:19999#Прокси 2
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.128.66.32:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#Прокси 3
-vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsInBvcnQiOiIxODAwMCIsInNjeSI6ImF1dG8iLCJ2IjoiMiIsIm5ldCI6InJhdyIsInR5cGUiOiJub25lIiwidGxzIjoibm9uZSIsInBzIjoiW/Cfh6jwn4emXSBbdm0tbm8tcmFdIFsyNjEyMTUtMTkxOTUzLjcxOV0ifQo=#Прокси 4
+vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=raw&headerType=none&security=reality&fp=firefox&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sni=www.oracle.com&sid=bec997b2f7#Прокси 1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.130:19999#Прокси 2
+vless://58c71bfc-ec29-4b4a-b255-b32d9bc4b125@38.125.120.177:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=safari&pbk=LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8&sni=www.apple.com&sid=472c65f5eb2cec18#Прокси 3
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.32.18:19999#Прокси 4
