@@ -1,6 +1,6 @@
 # Отфильтрованный список VPN-конфигов
 
-Обновлено: **2026-12-17T12:07:05Z** UTC (прогон занял 43 с)
+Обновлено: **2026-12-17T21:38:54Z** UTC (прогон занял 44 с)
 
 ## Что проверялось
 
@@ -17,62 +17,66 @@
 | Шаг | Осталось |
 | --- | ---: |
 | Строк в источниках | 450 |
-| Разобрано в конфиги | 365 |
-| Уникальных | 365 |
-| Endpoint отвечает по TCP | 362 |
-| YouTube доступен | 220 |
-| + Telegram (HTTP) доступен | 192 |
-| + дата-центр Telegram доступен | 192 |
-| + скорость ≥ 3.0 Мбит/с | 92 |
-| **В итоговом списке** | **92** |
+| Разобрано в конфиги | 409 |
+| Уникальных | 409 |
+| Endpoint отвечает по TCP | 402 |
+| YouTube доступен | 279 |
+| + Telegram (HTTP) доступен | 256 |
+| + дата-центр Telegram доступен | 256 |
+| + скорость ≥ 3.0 Мбит/с | 132 |
+| **В итоговом списке** | **132** |
 
 ## По протоколам
 
 | Протокол | В списке |
 | --- | ---: |
-| vmess | 41 |
-| shadowsocks | 37 |
-| vless | 14 |
+| vmess | 57 |
+| shadowsocks | 54 |
+| vless | 21 |
 
 ## По странам
 
 | Страна | В списке |
 | --- | ---: |
-| US | 47 |
-| CA | 15 |
+| US | 63 |
+| CA | 19 |
+| IT | 9 |
 | ?? | 8 |
-| CH | 5 |
-| FR | 3 |
-| GB | 3 |
-| SE | 2 |
-| ES | 2 |
+| DE | 6 |
+| JP | 5 |
+| GB | 4 |
+| CH | 3 |
 | NL | 2 |
+| FR | 2 |
+| ES | 2 |
+| SG | 2 |
+| HK | 2 |
 | MD | 1 |
-| DE | 1 |
-| IT | 1 |
-| BE | 1 |
-| JP | 1 |
+| IS | 1 |
+| KR | 1 |
+| MY | 1 |
+| CZ | 1 |
 
 ## Самые быстрые
 
 | # | Имя | Протокол | Страна | Мбит/с | YouTube, мс | Telegram, мс |
 | ---: | --- | --- | --- | ---: | ---: | ---: |
-| 1 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 26.77 | 13 | 321 |
-| 2 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 26.04 | 14 | 267 |
-| 3 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 11.48 | 30 | 287 |
-| 4 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 10.76 | 26 | 655 |
-| 5 | [🇨🇦] [vm-no-ra] [261217-053642.701] | vmess | CA | 9.51 | 81 | 330 |
-| 6 | 🏳[openproxylist.com] ss- | shadowsocks | ?? | 8.83 | 73 | 372 |
-| 7 | [🇨🇦] [vm-no-ra] [261217-053641.951] | vmess | CA | 8.71 | 85 | 941 |
-| 8 | [🇨🇦] [vm-no-ra] [261217-053642.260] | vmess | CA | 8.68 | 85 | 320 |
-| 9 | [🇨🇦] [vm-no-ra] [261217-053642.527] | vmess | CA | 8.66 | 86 | 344 |
-| 10 | [🇨🇦] [vm-no-ra] [261217-053731.738] | vmess | CA | 8.52 | 79 | 327 |
+| 1 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 10.38 | 102 | 485 |
+| 2 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 9.83 | 97 | 435 |
+| 3 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 8.52 | 97 | 465 |
+| 4 | 🇺🇸 United States, Phoenix | [BL] | vless | US | 8.52 | 87 | 495 |
+| 5 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 8.22 | 125 | 402 |
+| 6 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 8.19 | 145 | 443 |
+| 7 | 🏳[openproxylist.com] ss- | shadowsocks | ?? | 8.01 | 140 | 477 |
+| 8 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 7.88 | 126 | 425 |
+| 9 | 🇺🇸[openproxylist.com] ss-US | shadowsocks | US | 7.39 | 132 | 415 |
+| 10 | 🇺🇸 United States, Phoenix | [BL] | vless | US | 7.22 | 84 | 483 |
 
 ## Что не удалось проверить
 
 | Причина | Конфигов |
 | --- | ---: |
-| transport-xhttp-unsupported | 84 |
+| transport-xhttp-unsupported | 40 |
 
 ## Ссылки
 
