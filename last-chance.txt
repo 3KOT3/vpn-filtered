@@ -1,4 +1,4 @@
-vmess://eyJhZGQiOiIxNDkuMjQ4LjIwLjk4IiwiaWQiOiJhMTg4MTRkNy0wNzg5LTQ3MTYtODEyYS04ZmJhM2U4MjljZTEiLCJwb3J0IjoiNDQzIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJb8J+HuvCfh7hdIFt2bS1uby1yYV0gWzI2MTIxOC0wOTMzMjkuMzc5XSJ9Cg==#Прокси 1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.88.63.85:19999#Прокси 2
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.202.49.107:19999#Прокси 3
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.94:19999#Прокси 4
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.126.194.45:19999#Прокси 1
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.7:52014?encryption=none&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&insecure=0&flow=xtls-rprx-vision#Прокси 2
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.4.209:19999#Прокси 3
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.16:52014?encryption=none&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&insecure=0&flow=xtls-rprx-vision#Прокси 4
