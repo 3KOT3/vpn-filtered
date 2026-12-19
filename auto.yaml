@@ -6,168 +6,150 @@ log-level: warning
 
 proxies:
   - name: "proxy-1"
-    server: "172.111.38.170"
-    port: 19999
+    server: "173.232.182.124"
+    port: 52014
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
   - name: "proxy-2"
-    server: "68.67.199.171"
-    port: 19999
+    server: "173.232.182.142"
+    port: 52014
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
   - name: "proxy-3"
-    server: "23.175.145.172"
+    server: "68.67.199.225"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-4"
-    server: "67.220.85.46"
-    port: 18000
+    server: "176.126.194.17"
+    port: 1270
     udp: true
     type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-5"
-    server: "67.220.85.46"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-6"
-    server: "38.125.120.177"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "58c71bfc-ec29-4b4a-b255-b32d9bc4b125"
-    flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.apple.com"
-    reality-opts:
-      public-key: "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8"
-      short-id: "472c65f5eb2cec18"
-    client-fingerprint: "safari"
-  - name: "proxy-7"
-    server: "62.169.132.9"
+    servername: "xmfhlpy.com"
+  - name: "proxy-5"
+    server: "158.173.4.209"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-6"
+    server: "68.67.199.79"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
+  - name: "proxy-7"
+    server: "5.161.29.23"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "cdb5ab76-8610-45d9-b22d-dbb351e2b135"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.python.org"
+    reality-opts:
+      public-key: "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk"
+      short-id: "f79125b987dc2e81"
+    client-fingerprint: "firefox"
   - name: "proxy-8"
-    server: "185.155.103.209"
+    server: "76.9.109.63"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-9"
-    server: "40.27.216.9"
+    server: "151.242.20.36"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-10"
-    server: "178.93.212.45"
+    server: "76.9.109.45"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-11"
-    server: "178.93.212.72"
-    port: 19999
+    server: "38.76.150.25"
+    port: 443
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-12"
-    server: "178.93.212.98"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: "vless"
+    uuid: "8d87ed9f-5bca-4414-ad98-34ed9ffc7c21"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "gateway.icloud.com"
+    reality-opts:
+      public-key: "R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA"
+      short-id: "b55cf7eaff554a3d"
+    client-fingerprint: "chrome"
+  - name: "proxy-12"
+    server: "76.9.109.43"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
   - name: "proxy-13"
-    server: "158.173.6.9"
+    server: "178.93.212.189"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-14"
-    server: "23.162.200.198"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-15"
     server: "169.197.141.160"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-15"
+    server: "178.93.212.72"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-16"
-    server: "40.27.216.27"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-17"
-    server: "178.93.212.224"
-    port: 1270
-    udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "proxy-18"
-    server: "216.106.182.85"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-19"
-    server: "176.116.35.18"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-20"
-    server: "38.91.101.225"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-21"
-    server: "157.254.251.18"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-22"
     server: "38.110.1.246"
     port: 18000
     udp: true
@@ -175,9 +157,62 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
+  - name: "proxy-17"
+    server: "23.162.200.198"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-18"
+    server: "76.9.109.16"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
+  - name: "proxy-19"
+    server: "67.220.85.46"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-20"
+    server: "23.162.200.198"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-21"
+    server: "38.110.1.246"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-22"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-23"
-    server: "178.93.212.231"
-    port: 11371
+    server: "178.93.212.116"
+    port: 1270
     udp: true
     type: "vmess"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -186,25 +221,20 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
   - name: "proxy-24"
-    server: "178.93.212.132"
-    port: 11371
+    server: "23.162.200.198"
+    port: 18000
     udp: true
     type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
   - name: "proxy-25"
-    server: "178.93.212.123"
-    port: 11371
+    server: "178.93.212.36"
+    port: 19999
     udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-26"
     server: "38.110.1.246"
     port: 18000
@@ -214,15 +244,18 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-27"
-    server: "178.93.212.152"
-    port: 1270
+    server: "76.9.109.7"
+    port: 52014
     udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
   - name: "proxy-28"
     server: "38.110.1.246"
     port: 18000
@@ -240,8 +273,8 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-30"
-    server: "178.93.212.107"
-    port: 1270
+    server: "178.93.212.231"
+    port: 11371
     udp: true
     type: "vmess"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -250,7 +283,7 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
   - name: "proxy-31"
-    server: "38.110.1.246"
+    server: "134.195.196.211"
     port: 18000
     udp: true
     type: "vmess"
@@ -258,22 +291,22 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-32"
-    server: "178.93.212.189"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-33"
-    server: "38.110.1.246"
+    server: "84.17.41.2"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
+  - name: "proxy-33"
+    server: "185.122.130.9"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-34"
-    server: "23.162.200.198"
+    server: "84.17.41.2"
     port: 18000
     udp: true
     type: "vmess"
@@ -281,35 +314,6 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-35"
-    server: "23.162.200.198"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-36"
-    server: "23.162.200.198"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-37"
-    server: "5.161.18.186"
-    port: 443
-    udp: true
-    type: "vless"
-    uuid: "3c86ce8d-764e-4268-8271-2b6315919a4c"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.ya.ru"
-    reality-opts:
-      public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
-      short-id: "82ac653a007b1ae8"
-    client-fingerprint: "firefox"
-  - name: "proxy-38"
     server: "67.220.85.46"
     port: 18000
     udp: true
@@ -317,21 +321,15 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-39"
-    server: "76.9.109.9"
-    port: 19999
+  - name: "proxy-36"
+    server: "84.17.41.2"
+    port: 18000
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-40"
-    server: "23.175.145.21"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-41"
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-37"
     server: "38.110.1.246"
     port: 18000
     udp: true
@@ -339,24 +337,64 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
+  - name: "proxy-38"
+    server: "178.93.212.195"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "proxy-39"
+    server: "23.162.200.198"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-40"
+    server: "178.93.212.152"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "proxy-41"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-42"
-    server: "84.17.41.2"
-    port: 18000
+    server: "38.125.120.177"
+    port: 443
     udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
+    type: "vless"
+    uuid: "58c71bfc-ec29-4b4a-b255-b32d9bc4b125"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8"
+      short-id: "472c65f5eb2cec18"
+    client-fingerprint: "safari"
   - name: "proxy-43"
-    server: "84.17.41.2"
-    port: 18000
+    server: "158.173.6.209"
+    port: 19999
     udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-44"
-    server: "84.17.41.2"
+    server: "169.197.142.22"
     port: 18000
     udp: true
     type: "vmess"
@@ -364,7 +402,7 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-45"
-    server: "84.17.41.2"
+    server: "67.220.85.46"
     port: 18000
     udp: true
     type: "vmess"
@@ -388,7 +426,7 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-48"
-    server: "84.17.41.2"
+    server: "169.197.142.22"
     port: 18000
     udp: true
     type: "vmess"
@@ -404,83 +442,14 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-50"
-    server: "176.126.194.45"
-    port: 19999
+    server: "84.17.41.2"
+    port: 18000
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-51"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-52"
-    server: "76.9.109.63"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-53"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-54"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-55"
-    server: "158.173.4.209"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-56"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-57"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-58"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-59"
-    server: "84.17.41.2"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-60"
     server: "23.162.200.198"
     port: 18000
     udp: true
@@ -488,7 +457,21 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-61"
+  - name: "proxy-52"
+    server: "178.93.212.216"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-53"
+    server: "167.88.61.163"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-54"
     server: "169.197.142.22"
     port: 18000
     udp: true
@@ -496,8 +479,68 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
+  - name: "proxy-55"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-56"
+    server: "169.197.142.22"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-57"
+    server: "169.197.142.22"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-58"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-59"
+    server: "40.27.216.9"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-60"
+    server: "169.197.142.22"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-61"
+    server: "40.27.216.70"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "chrome"
   - name: "proxy-62"
-    server: "167.88.61.163"
+    server: "185.155.103.209"
     port: 19999
     udp: true
     type: "ss"
@@ -512,30 +555,29 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-64"
-    server: "45.86.50.9"
+    server: "84.17.41.2"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+  - name: "proxy-65"
+    server: "176.116.35.18"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-65"
-    server: "169.197.142.22"
-    port: 18000
-    udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
   - name: "proxy-66"
-    server: "169.197.142.22"
-    port: 18000
+    server: "40.27.216.27"
+    port: 19999
     udp: true
-    type: "vmess"
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-67"
-    server: "169.197.142.22"
+    server: "84.17.41.2"
     port: 18000
     udp: true
     type: "vmess"
@@ -551,40 +593,33 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-69"
-    server: "23.238.110.6"
-    port: 443
+    server: "84.17.41.2"
+    port: 18000
     udp: true
-    type: "vless"
-    uuid: "052ff513-0ecd-42cd-b724-190fb42c67b4"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "apple.com"
-    reality-opts:
-      public-key: "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs"
-      short-id: "b53f8b8c"
-    client-fingerprint: "chrome"
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-70"
-    server: "149.7.16.66"
-    port: 19999
+    server: "40.27.216.78"
+    port: 11371
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-71"
-    server: "176.126.194.25"
-    port: 52014
-    udp: true
-    type: "vless"
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    flow: "xtls-rprx-vision"
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     tls: true
-    servername: "cloudflare.com"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    client-fingerprint: "chrome"
+    servername: "xmfhlpy.com"
+  - name: "proxy-71"
+    server: "134.195.196.211"
+    port: 18000
+    udp: true
+    type: "vmess"
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "proxy-72"
-    server: "169.197.142.22"
+    server: "134.195.196.211"
     port: 18000
     udp: true
     type: "vmess"
@@ -592,163 +627,166 @@ proxies:
     alterId: 0
     cipher: "auto"
   - name: "proxy-73"
-    server: "38.109.228.210"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-74"
-    server: "onyxvpn.cv"
-    port: 80
-    udp: true
-    type: "vmess"
-    uuid: "8204da81-130d-4236-881a-5c99d44a41e3"
-    alterId: 0
-    cipher: "auto"
-  - name: "proxy-75"
-    server: "167.17.64.87"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-76"
-    server: "169.197.142.22"
+    server: "134.195.196.211"
     port: 18000
     udp: true
     type: "vmess"
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-  - name: "proxy-77"
-    server: "38.109.228.162"
-    port: 19999
+  - name: "proxy-74"
+    server: "8.216.18.170"
+    port: 5555
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-78"
-    server: "158.173.199.9"
-    port: 19999
+    password: "123456"
+  - name: "proxy-75"
+    server: "154.40.137.87"
+    port: 443
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-79"
-    server: "217.217.212.36"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-80"
+    type: "vless"
+    uuid: "48b0e993-c3a4-4f7e-a771-36c64095fb0e"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng"
+      short-id: "93923204863bd5bd"
+    client-fingerprint: "safari"
+  - name: "proxy-76"
     server: "158.173.196.82"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-81"
-    server: "93.177.115.45"
+  - name: "proxy-77"
+    server: "158.173.199.9"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-82"
-    server: "93.177.115.18"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-83"
+  - name: "proxy-78"
     server: "64.204.147.117"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-79"
+    server: "89.222.112.197"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-80"
+    server: "188.191.111.29"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-81"
+    server: "172.99.190.64"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-82"
+    server: "38.114.120.191"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-83"
+    server: "64.204.147.153"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-84"
-    server: "93.177.115.9"
+    server: "172.99.190.149"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-85"
-    server: "93.177.115.81"
-    port: 19999
+    server: "170.62.194.104"
+    port: 443
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vless"
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anytype.io"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+    client-fingerprint: "chrome"
   - name: "proxy-86"
-    server: "82.153.62.108"
+    server: "64.204.147.234"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-87"
-    server: "82.153.62.81"
+    server: "172.99.190.13"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-88"
-    server: "64.204.147.225"
+    server: "149.7.16.30"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-89"
-    server: "151.247.88.27"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-90"
     server: "151.242.31.36"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-90"
+    server: "82.153.62.90"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-91"
-    server: "151.242.31.153"
+    server: "178.92.58.36"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-92"
-    server: "151.242.31.171"
-    port: 19999
+    server: "151.242.31.106"
+    port: 52014
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
   - name: "proxy-93"
-    server: "158.173.196.73"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-94"
-    server: "152.233.16.130"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-95"
-    server: "93.177.115.34"
+    server: "178.208.186.7"
     port: 52014
     udp: true
     type: "vless"
@@ -760,14 +798,38 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     client-fingerprint: "chrome"
+  - name: "proxy-94"
+    server: "188.191.111.46"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "proxy-95"
+    server: "82.153.62.108"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-96"
-    server: "23.166.88.147"
+    server: "82.153.62.154"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-97"
+    server: "8.211.174.60"
+    port: 5555
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "proxy-98"
     server: "37.221.92.230"
     port: 443
     udp: true
@@ -777,101 +839,91 @@ proxies:
     tls: true
     servername: "jivacu.friends-connected.com"
     client-fingerprint: "chrome"
-  - name: "proxy-98"
-    server: "107.149.35.18"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-99"
-    server: "79.127.184.118"
-    port: 19999
+    server: "151.242.31.106"
+    port: 52014
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
   - name: "proxy-100"
-    server: "152.233.20.225"
+    server: "82.153.233.81"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-101"
-    server: "23.166.88.65"
+    server: "93.177.115.9"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-102"
-    server: "202.50.253.119"
+    server: "93.177.115.81"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-103"
-    server: "202.50.253.108"
-    port: 2999
+    server: "158.173.196.73"
+    port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-104"
-    server: "186.190.215.171"
+    server: "82.153.233.27"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-105"
-    server: "23.166.88.63"
+    server: "152.233.20.225"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-106"
-    server: "89.222.112.197"
+    server: "64.204.147.99"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-107"
-    server: "31.77.10.49"
-    port: 443
+    server: "151.242.31.189"
+    port: 19999
     udp: true
-    type: "vless"
-    uuid: "ec602fad-a5af-4b6f-91d0-977bf97b1d2f"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.nvidia.com"
-    reality-opts:
-      public-key: "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE"
-      short-id: "b7f1063a40"
-    client-fingerprint: "firefox"
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-108"
-    server: "64.204.147.96"
-    port: 11371
+    server: "178.208.179.9"
+    port: 19999
     udp: true
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-109"
-    server: "82.153.62.190"
+    server: "186.190.215.171"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-110"
-    server: "186.190.215.60"
+    server: "23.166.88.65"
     port: 19999
     udp: true
     type: "ss"
@@ -891,35 +943,291 @@ proxies:
       short-id: "a0965d38b04e"
     client-fingerprint: "firefox"
   - name: "proxy-112"
-    server: "178.92.58.36"
+    server: "38.109.228.144"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-113"
-    server: "64.204.147.126"
+    server: "186.190.215.177"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-114"
-    server: "185.231.233.146"
-    port: 19999
+    server: "82.153.62.33"
+    port: 11371
     udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "proxy-115"
-    server: "186.190.215.207"
+    server: "93.177.115.18"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "proxy-116"
-    server: "82.24.154.10"
+    server: "178.94.213.18"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-117"
+    server: "202.50.253.108"
+    port: 2999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-118"
+    server: "186.190.215.25"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-119"
+    server: "186.190.215.60"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-120"
+    server: "185.126.67.72"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "04d5da2f-71d7-4f44-b480-49ba500c86bb"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de6.omgcloud.ru"
+    reality-opts:
+      public-key: "6P1dHRSoTDXBsWIRc-mBcdMokDBtjGPdMpV6IQCB6n0"
+    client-fingerprint: "edge"
+  - name: "proxy-121"
+    server: "151.247.88.27"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-122"
+    server: "79.127.184.118"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-123"
+    server: "18.66.102.11"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "33bee56c-5708-417d-8f4a-2c132601a033"
+    tls: true
+    servername: "d1qgbph83a8fw2.cloudfront.net"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "d1qgbph83a8fw2.cloudfront.net"
+  - name: "proxy-124"
+    server: "82.153.62.190"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-125"
+    server: "151.242.31.63"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-126"
+    server: "109.66.98.46"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "15b171g.nl7.h1clayd.click"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    client-fingerprint: "chrome"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "proxy-127"
+    server: "93.177.115.45"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-128"
+    server: "82.47.142.9"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-129"
+    server: "151.247.88.81"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-130"
+    server: "202.50.253.9"
+    port: 2999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-131"
+    server: "107.149.35.18"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-132"
+    server: "185.231.233.146"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-133"
+    server: "82.47.148.33"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "proxy-134"
+    server: "178.93.212.151"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: "random"
+  - name: "proxy-135"
+    server: "64.204.147.63"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-136"
+    server: "23.166.88.63"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-137"
+    server: "202.50.253.119"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-138"
+    server: "18.66.102.11"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "33bee56c-5708-417d-8f4a-2c132601a033"
+    tls: true
+    servername: "d1qgbph83a8fw2.cloudfront.net"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "d1qgbph83a8fw2.cloudfront.net"
+  - name: "proxy-139"
+    server: "82.41.50.104"
+    port: 20057
+    udp: true
+    type: "vless"
+    uuid: "c597ad5d-e376-4681-9d5e-8210cdd0f59e"
+    tls: true
+    servername: "aws.amazon.com"
+    reality-opts:
+      public-key: "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4"
+      short-id: "46e3b75cd192562a"
+    client-fingerprint: "chrome"
+  - name: "proxy-140"
+    server: "152.233.16.130"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-141"
+    server: "64.204.147.125"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "proxy-142"
+    server: "18.66.102.11"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "33bee56c-5708-417d-8f4a-2c132601a033"
+    tls: true
+    servername: "d1qgbph83a8fw2.cloudfront.net"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "d1qgbph83a8fw2.cloudfront.net"
+  - name: "proxy-143"
+    server: "82.22.99.9"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-144"
+    server: "151.247.78.45"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-145"
+    server: "c739cet.pl6.hopnode.icu"
     port: 443
     udp: true
     type: "vless"
@@ -930,118 +1238,71 @@ proxies:
     reality-opts:
       public-key: "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI"
       short-id: "4fe1be6dc5eb3a59"
-    client-fingerprint: "firefox"
-  - name: "proxy-117"
-    server: "186.190.215.25"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-118"
-    server: "178.208.179.9"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-119"
-    server: "186.190.215.177"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-120"
-    server: "64.204.147.153"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-121"
-    server: "82.22.99.9"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-122"
-    server: "178.94.213.18"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-123"
-    server: "82.153.233.81"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-124"
-    server: "178.94.237.9"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-125"
-    server: "82.47.142.9"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-126"
-    server: "82.153.233.45"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-127"
-    server: "45.133.192.254"
-    port: 19999
-    udp: true
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-128"
-    server: "91.98.98.152"
+    client-fingerprint: "chrome"
+  - name: "proxy-146"
+    server: "dc56f0g.pl6.hopnode.icu"
     port: 443
     udp: true
     type: "vless"
-    uuid: "e3861ee2-1512-496c-bd5f-c49ca2608776"
-    flow: "xtls-rprx-vision"
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
     tls: true
-    servername: "www.asus.com"
+    servername: "dc56f0g.pl6.hopnode.icu"
     reality-opts:
-      public-key: "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk"
-      short-id: "158e0d07275f5969"
-    client-fingerprint: "chrome"
-  - name: "proxy-129"
+      public-key: "TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E"
+      short-id: "943707aa6d8f9300"
+    client-fingerprint: "firefox"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "f285e2f0f29d"
+  - name: "proxy-147"
     server: "79.176.255.9"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-130"
+  - name: "proxy-148"
+    server: "151.242.31.171"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-149"
     server: "79.176.255.18"
     port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "proxy-131"
-    server: "8.216.18.189"
-    port: 5555
+  - name: "proxy-150"
+    server: "66.163.117.245"
+    port: 443
+    udp: true
+    type: "ss"
+    cipher: "chacha20-ietf-poly1305"
+    password: "n87cM0Lv7Y3T"
+  - name: "proxy-151"
+    server: "178.94.237.9"
+    port: 19999
     udp: true
     type: "ss"
     cipher: "aes-256-gcm"
-    password: "123456"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-152"
+    server: "45.133.192.254"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "proxy-153"
+    server: "167.17.64.87"
+    port: 19999
+    udp: true
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
 proxy-groups:
   - name: Auto
@@ -1182,6 +1443,28 @@ proxy-groups:
       - "proxy-129"
       - "proxy-130"
       - "proxy-131"
+      - "proxy-132"
+      - "proxy-133"
+      - "proxy-134"
+      - "proxy-135"
+      - "proxy-136"
+      - "proxy-137"
+      - "proxy-138"
+      - "proxy-139"
+      - "proxy-140"
+      - "proxy-141"
+      - "proxy-142"
+      - "proxy-143"
+      - "proxy-144"
+      - "proxy-145"
+      - "proxy-146"
+      - "proxy-147"
+      - "proxy-148"
+      - "proxy-149"
+      - "proxy-150"
+      - "proxy-151"
+      - "proxy-152"
+      - "proxy-153"
 
 rules:
   - MATCH,Auto
